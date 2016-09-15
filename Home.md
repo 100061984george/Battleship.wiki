@@ -3,7 +3,7 @@
 ![hello](wiki/Desert.jpg)
 ![](![](C:\Users\Celina Phang\Battleship.wiki))
 ---
-![I am Koala](Battleship/Koala.jpg)# Overview of the Gameplay #
+# Overview of the Gameplay #
 
 ---
 
@@ -11,7 +11,7 @@
 
 ---
 # User Interface #
-
+![Koala is tired](Battleship/Koala.jpg)
 ---
 
 # Gameplay #
