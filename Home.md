@@ -45,7 +45,7 @@ Battleship game has some game rules which must be followed. They are
 **Picture and Sound of Battleship game**
 
 1. Picture of ships
-
+![](wiki/first.jpg)
 2. Background of battleship
 
 3. board
