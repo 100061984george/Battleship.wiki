@@ -22,7 +22,9 @@ Battleship is a game for two players, both of the players use their strategy ski
 
 ---
 # Game screens and flow #
-![battleship main screen](wiki/battleship.jpg)
+By using the game flow above, user may know how this game actually process and it should be easy. It is quite excited when user shot the opponent's ship and get another extra chance as a reward. The less move user did, means that user is stronger than oppenent.
+
+
 ---
 # User Interface #
 Main menu	-	This screen contains two options which are Start option to allow user to start the game and Quit to let user exit the game. When player select the options, the clicked sound will be played. This screen will also plays background music.
