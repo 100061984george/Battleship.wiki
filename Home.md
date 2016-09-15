@@ -3,7 +3,7 @@
 
 ![](![](C:\Users\Celina Phang\Battleship.wiki))
 ---
-![I am Koala](https://github.com/100061984george/Battleship.wiki.git/Koala.jpg)# Overview of the Gameplay #
+![I am Koala](/Battleship.wiki.git/Koala.jpg)# Overview of the Gameplay #
 
 ---
 
