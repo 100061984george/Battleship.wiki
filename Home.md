@@ -33,5 +33,10 @@ Battleship game has some game rules which must be followed. They are
 
 ---
 # Assets: #
-
+**Picture and Sound of Battleship game**
+Picture of ships
+Background of battleship
+board
+start/end screen
+main menu 
 ---
