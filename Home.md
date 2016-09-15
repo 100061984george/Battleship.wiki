@@ -21,6 +21,8 @@ Battleship is a guessing strategy game for two person. It is a game with pencil 
 
 ---
 # User Interface #
+Main menu	-	This screen contains two options which are Start option to allow user to start the game and Quit to let user exit the game. When player select the options, the clicked sound will be played. This screen will also plays background music.
+Game screen	-	This screen is the screen for player to interact with the program. Player play game in this screen and the sound will be played when the ships are boomed and missed the shoots. When the player wins the game, the victory sound will played and when he/she losed the game will played the loser sound.
 
 ---
 
