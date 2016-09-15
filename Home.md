@@ -1,4 +1,4 @@
-![](wiki/Desert.jpg) # Team & Title Details #
+![](wiki/EXO.jpg) # Team & Title Details #
 
 Members: George Lu
 
