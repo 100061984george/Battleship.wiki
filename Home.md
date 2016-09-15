@@ -1,10 +1,10 @@
 # Team & Title Details #
-George Lu
+Members: George Lu
 Gordon Ngu
 Fong Shi Chiang
 Celina Phang
 
-Battleships
+Title: Battleships
 
 ---
 # Overview of the Gameplay #
