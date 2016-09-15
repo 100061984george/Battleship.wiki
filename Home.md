@@ -1,7 +1,8 @@
-![](wiki/Lighthouse.jpg)
 # Team & Title Details #
-![hello](wiki/Desert.jpg)
-![](![](C:\Users\Celina Phang\Battleship.wiki))
+George Lu
+Gordon Ngu
+Fong Shi Chiang
+Celina Phang
 ---
 # Overview of the Gameplay #
 
