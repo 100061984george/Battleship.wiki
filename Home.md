@@ -11,7 +11,7 @@
 
 ---
 # User Interface #
-![Koala is tired](Battleship/Koala.jpg)
+![Koala is tired][[(Battleship/Koala.jpg)]]
 ---
 
 # Gameplay #
