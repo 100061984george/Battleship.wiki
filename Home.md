@@ -1,4 +1,5 @@
-![](wiki/Lighthouse.jpg) # Team & Title Details #
+![battleship logo](wiki/battleship.jpg)
+# Team & Title Details #
 
 Members: George Lu
 
