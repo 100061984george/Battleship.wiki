@@ -3,6 +3,7 @@ George Lu
 Gordon Ngu
 Fong Shi Chiang
 Celina Phang
+
 ---
 # Overview of the Gameplay #
 
