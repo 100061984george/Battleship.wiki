@@ -4,6 +4,8 @@ Gordon Ngu
 Fong Shi Chiang
 Celina Phang
 
+Battleships
+
 ---
 # Overview of the Gameplay #
 
