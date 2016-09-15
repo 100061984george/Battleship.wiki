@@ -11,9 +11,10 @@ Title: Battleships
 
 ---
 # Overview of the Gameplay #
-Battleship is a guessing strategy game for two person. It is a game with pencil and paper game since World War I. There have been lots of version of new version battleship, including Wii, DS & 3DS. It is an interesting game with Pacific Ocean as background and an inspirational music.  
----
 
+Battleship is a guessing strategy game for two person. It is a game with pencil and paper game since World War I. There have been lots of version of new version battleship, including Wii, DS & 3DS. It is an interesting game with Pacific Ocean as background and an inspirational music.  
+
+---
 # Game screens and flow #
 
 ---
