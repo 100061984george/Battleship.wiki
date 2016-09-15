@@ -2,7 +2,7 @@
 ![](Battleship.wiki\Lighthouse.jpg)
 ![](![](C:\Users\Celina Phang\Battleship.wiki))
 ---
-# Overview of the Gameplay #
+![I am Koala](https://github.com/100061984george/Battleship.wiki.git/Koala.jpg)# Overview of the Gameplay #
 
 ---
 
