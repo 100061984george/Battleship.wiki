@@ -1,4 +1,4 @@
-# Team & Title Details #
+![](wiki/Desert.jpg)# Team & Title Details #
 Members: George Lu
 
 Gordon Ngu
