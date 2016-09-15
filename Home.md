@@ -1,7 +1,7 @@
 # Team & Title Details #
 ![](Battleship.wiki/Lighthouse.jpg)
 ---
-# Overview of the Gameplay #
+![I am Koala](Battleship.wiki/Koala.jpg)# Overview of the Gameplay #
 
 ---
 
