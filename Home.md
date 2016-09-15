@@ -4,3 +4,17 @@
 # Overview of the Gameplay #
 
 ---
+
+# Game screens and flow #
+
+---
+# User Interface #
+
+---
+
+# Gameplay #
+
+---
+# Assets: #
+
+---
