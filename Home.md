@@ -1,7 +1,10 @@
 # Team & Title Details #
 Members: George Lu
+
 Gordon Ngu
+
 Fong Shi Chiang
+
 Celina Phang
 
 Title: Battleships
