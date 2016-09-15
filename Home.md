@@ -1,24 +1,24 @@
 ![battleship logo](wiki/battleship.jpg)
 # Team & Title Details #
 
-Members: 
+## Members: ## 
 
-George Lu
+* George Lu
 
-Gordon Ngu
+* Gordon Ngu
 
-Fong Shi Chiang
+* Fong Shi Chiang
 
 Celina Phang
 
-Title: 
+## Title: ## 
 
 Battleships
 
 ---
 # Overview of the Gameplay #
 
-Battleship is a guessing strategy game for two person. It is a game with pencil and paper game since World War I. There have been lots of version of new version battleship, including Wii, DS & 3DS. It is an interesting game with Pacific Ocean as background and an inspirational music.  
+Battleship is a game for two players, both of the players use their strategy skill to guess where the location of opponent's ships are. The game platform is targeted on the web-based platform, whose devices can surf or connect to internet. It is developed by simple graphics for a better user experience and inspiration background music.
 
 ---
 # Game screens and flow #
