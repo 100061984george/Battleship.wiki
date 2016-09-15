@@ -18,10 +18,12 @@ Title: Battleships
 
 ---
 # User Interface #
-![Koala is tired](Battleship/Koala.jpg)
+
 ---
 
 # Gameplay #
+Battleship game is a guessing game whereby you will need to guess where your opponent arrange their ships and shot it. This game is played by defeating enemy's ship one by one until there are no more ships left. It is played on a board with four grids, two for each player.In 1 grid the player will arrange the ships while the other board will record the scores. 
+Before the game start, each player will arrange their ships secretly on the grid either horizontally or vertically. Different type of ship has different sizes. While arranging the ships, note that the ships cannot be overlap. When the game starts, each player takes turn to target the square that want to be shot. When the player shot the ship correctly, a red cross and a notification will appear. Game ends when the squares of all the ships had been hit and sunk. This game will be more fun if you imagine that you are a commander on a ship who are going to fight the enemy's ships they meet on the sea.
 
 ---
 # Assets: #
