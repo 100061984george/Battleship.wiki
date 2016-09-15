@@ -1,4 +1,5 @@
-![](wiki/Lighthouse.jpg) # Team & Title Details #
+![battleship logo](wiki/battleship.jpg)
+# Team & Title Details #
 
 Members: George Lu
 
@@ -20,24 +21,37 @@ Battleship is a guessing strategy game for two person. It is a game with pencil 
 
 ---
 # User Interface #
+Main menu	-	This screen contains two options which are Start option to allow user to start the game and Quit to let user exit the game. When player select the options, the clicked sound will be played. This screen will also plays background music.
+
+Game screen	-	This screen is the screen for player to interact with the program. Player play game in this screen and the sound will be played when the ships are boomed and missed the shoots. When the player wins the game, the victory sound will played and when he/she losed the game will played the loser sound.
 
 ---
 
 # Gameplay #
 Battleship game is a guessing game whereby you will need to guess where your opponent arrange their ships and shot it. This game is played by defeating enemy's ship one by one until there are no more ships left. It is played on a board with four grids, two for each player.In 1 grid the player will arrange the ships while the other board will record the scores. 
 Before the game start, each player will arrange their ships secretly on the grid either horizontally or vertically. Different type of ship has different sizes. While arranging the ships, note that the ships cannot be overlap. When the game starts, each player takes turn to target the square that want to be shot. When the player shot the ship correctly, a red cross and a notification will appear. Game ends when the squares of all the ships had been hit and sunk. This game will be more fun if you imagine that you are a commander on a ship who are going to fight the enemy's ships they meet on the sea.
+
 Battleship game has some game rules which must be followed. They are 
+
 1. While arranging the ships, note that the ships cannot be overlap and diagonal placement is not allowed.
+
 2. When the game begins, the player cannot move the position of their ships again. 
+
 3. You must announce to your opponent that you had sunk his ship. 
 
 
 ---
 # Assets: #
 **Picture and Sound of Battleship game**
+
 1. Picture of ships
+
 2. Background of battleship
+
 3. board
+
 4. start/end screen
+
 5. main menu 
+
 ---
