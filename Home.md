@@ -1,5 +1,5 @@
-![](Battleship.wiki/Lighthouse)# Team & Title Details #
-
+# Team & Title Details #
+![](Battleship.wiki/Lighthouse.jpg)
 ---
 # Overview of the Gameplay #
 
