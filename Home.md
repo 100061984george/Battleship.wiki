@@ -1,7 +1,7 @@
 ![battleship logo](wiki/battleship.jpg)
 # Team & Title Details #
 
-## Members: ## 
+## Members: 
 
 * George Lu
 
@@ -11,7 +11,7 @@
 
 * Celina Phang
 
-## Title: ## 
+## Title: 
 
 Battleships
 
