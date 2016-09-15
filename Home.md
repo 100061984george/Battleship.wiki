@@ -1,7 +1,9 @@
 ![battleship logo](wiki/battleship.jpg)
 # Team & Title Details #
 
-Members: George Lu
+Members: 
+
+George Lu
 
 Gordon Ngu
 
@@ -9,7 +11,9 @@ Fong Shi Chiang
 
 Celina Phang
 
-Title: Battleships
+Title: 
+
+Battleships
 
 ---
 # Overview of the Gameplay #
