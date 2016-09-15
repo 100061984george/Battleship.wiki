@@ -1,4 +1,4 @@
-![](wiki/EXO.jpg) # Team & Title Details #
+![](wiki/Lighthouse.jpg) # Team & Title Details #
 
 Members: George Lu
 
