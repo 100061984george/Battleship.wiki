@@ -62,4 +62,5 @@ Multiple board display in game
 ![](wiki/board.png)
 4. End screen
 ![](wiki/endscreen.jpg)
+
 ---
