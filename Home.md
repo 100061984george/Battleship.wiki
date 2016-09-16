@@ -34,7 +34,7 @@ The image above shows the basic game screen of Battleship. The white dot means p
 # User Interface #
 ## Main menu:
 
-This screen shall contains at least two basic options which are Start option to allow user to start the game and Quit to let user exit the game. When player select the options, the clicked sound will be played. This screen will also plays background music.
+This screen shall contains at least two basic options which are Start option to allow user to start the game and Quit to let user exit the game. The other options may include are high scores, multiplayer mode(if exist), setting and credit. When player select the options, the clicked sound will be played. This screen will also plays background music.
 ![menu](wiki/menu.png)
 
 ## Game screen:	
