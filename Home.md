@@ -22,7 +22,7 @@ Battleship is a game for two players, both of the players use their strategy ski
 
 ---
 # Game screens and flow #
-![](wiki/game1.png)
+![game](wiki/game.jpg)
 
 By using the game flow above, user may know how this game actually process and it should be easy. It is quite excited when user shot the opponent's ship and get another extra chance as a reward. The less move user did, means that user is stronger than oppenent.
 
