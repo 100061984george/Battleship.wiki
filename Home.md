@@ -26,12 +26,19 @@ Battleship is a game for two players, both of the players use their strategy ski
 
 By using the game flow above, user may know how this game actually process and it should be easy. It is quite excited when user shot the opponent's ship and get another extra chance as a reward. The less move user did, means that user is stronger than opponent.
 
+![](wiki/637447.png)
+
 The image above shows the basic game screen of Battleship. The white dot means player missed to hit opponent ships, but if hit them, the red dot will appear.
+
 ---
 # User Interface #
-Main menu	-	This screen contains two options which are Start option to allow user to start the game and Quit to let user exit the game. When player select the options, the clicked sound will be played. This screen will also plays background music.
+## Main menu:
 
-Game screen	-	This screen is the screen for player to interact with the program. Player play game in this screen and the sound will be played when the ships are boomed and missed the shoots. When the player wins the game, the victory sound will played and when he/she losed the game will played the loser sound.
+This screen contains two options which are Start option to allow user to start the game and Quit to let user exit the game. When player select the options, the clicked sound will be played. This screen will also plays background music.
+
+## Game screen:	
+
+This screen is the screen for player to interact with the program. Player play game in this screen and the sound will be played when the ships are boomed and missed the shoots. When the player wins the game, the victory sound will played and when he/she lost the game will played the loser sound.
 
 ---
 
@@ -39,28 +46,28 @@ Game screen	-	This screen is the screen for player to interact with the program.
 Battleship game is a guessing game whereby you will need to guess where your opponent arrange their ships and shot it. This game is played by defeating enemy's ship one by one until there are no more ships left. It is played on a board with four grids, two for each player.In 1 grid the player will arrange the ships while the other board will record the scores. 
 Before the game start, each player will arrange their ships secretly on the grid either horizontally or vertically. Different type of ship has different sizes. While arranging the ships, note that the ships cannot be overlap. When the game starts, each player takes turn to target the square that want to be shot. When the player shot the ship correctly, a red cross and a notification will appear. Game ends when the squares of all the ships had been hit and sunk. This game will be more fun if you imagine that you are a commander on a ship who are going to fight the enemy's ships they meet on the sea.
 
-Battleship game has some game rules which must be followed. They are 
+## Battleship game has some game rules which must be followed. They are: 
 
-1. While arranging the ships, note that the ships cannot be overlap and diagonal placement is not allowed.
+ 1. While arranging the ships, note that the ships cannot be overlap and diagonal placement is not allowed.
 
-2. When the game begins, the player cannot move the position of their ships again. 
+ 2. When the game begins, the player cannot move the position of their ships again. 
 
-3. You must announce to your opponent that you had sunk his ship. 
+ 3. You must announce to your opponent that you had sunk his ship. 
 
 
 ---
 # Assets: #
-**Picture and Sound of Battleship game**
+## **Picture and Sound of Battleship game**
 
-1. Picture of ships
+### 1. Picture of ships
 ![](wiki/first.jpg)
-2. Background of battleship
+###2. Background of battleship
 ![](wiki/ships.gif)
-3. Board
+### 3. Board
 ![](wiki/board2.jpg)
-Multiple board display in game
+### 4. Multiple board display in game
 ![](wiki/board.png)
-4. End screen
+### 5. End screen
 ![](wiki/endscreen.jpg)
 
 ---
