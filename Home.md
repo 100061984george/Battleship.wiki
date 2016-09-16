@@ -40,6 +40,7 @@ This screen shall contains at least two basic options which are Start option to 
 ## Game screen:	
 
 This screen is the screen for player to interact with the program. Player play game in this screen and the sound will be played when the ships are boomed and missed the shoots. When the player wins the game, the victory sound will played and when he/she lost the game will played the loser sound.
+
 ![gamescreen](wiki/gamescreen.gif)
 
 ---
