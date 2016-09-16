@@ -69,5 +69,12 @@ Before the game start, each player will arrange their ships secretly on the grid
 ![](wiki/board.png)
 ### 5. End screen
 ![](wiki/endscreen.jpg)
+### 6. Sound Track
+- hit soundtrack
+- win sound track
+- lose sound track
+- watershot sound track
+- background music
+- sink sound track
 
 ---
