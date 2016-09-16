@@ -55,7 +55,7 @@ Battleship game has some game rules which must be followed. They are
 1. Picture of ships
 ![](wiki/first.jpg)
 2. Background of battleship
-
+![](wiki/ships.gif)
 3. board
 
 4. start/end screen
