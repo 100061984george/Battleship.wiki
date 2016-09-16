@@ -65,9 +65,9 @@ Before the game start, each player will arrange their ships secretly on the grid
 ![](wiki/ships.gif)
 ### 3. Board
 ![](wiki/board2.jpg)
-Multiple board display in game
+### 4. Multiple board display in game
 ![](wiki/board.png)
-### 4. End screen
+### 5. End screen
 ![](wiki/endscreen.jpg)
 
 ---
