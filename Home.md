@@ -60,8 +60,6 @@ Battleship game has some game rules which must be followed. They are
 ![](wiki/board2.jpg)
 Multiple board display in game
 ![](wiki/board.png)
-4. start/end screen
-
-5. main menu 
-
+4. End screen
+![](wiki/endscreen.jpg)
 ---
