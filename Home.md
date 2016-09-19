@@ -18,7 +18,7 @@ Battleships
 ---
 # Overview of the Gameplay #
 
-Battleship is a game for two players, both of the players use their strategy skill to guess where the location of opponent's ships are. The game platform is targeted on the web-based platform, whose devices can surf or connect to internet. It is developed by simple graphics for a better user experience and inspiration background music.
+Battleship is a game for two players, both of the players use their strategy skill to guess where the location of opponent's ships are. The game platform is targeted on the web-based platform, whose devices can surf or connect to the  Internet. It is developed by simple graphics for a better user experience and inspiration background music.
 
 ---
 # Game screens and flow #
@@ -39,7 +39,7 @@ This screen shall contains at least two basic options which are Start option to 
 
 ## Game screen:	
 
-This screen is the screen for player to interact with the program. Player play game in this screen and the sound will be played when the ships are boomed and missed the shoots. When the player wins the game, the victory sound will played and when he/she lost the game will played the loser sound.
+This screen is the screen for player to interact with the program. Player plays game in this screen and the sound will be played when the ships are boomed and missed the shoots. When the player wins the game, the victory sound will be played.  Lost sound will be played when he/she lost the game.
 
 ![gamescreen](wiki/gamescreen.gif)
 
