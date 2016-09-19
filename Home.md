@@ -18,7 +18,7 @@ Battleships
 ---
 # Overview of the Gameplay #
 
-Battleship is a game for two players, both of the players use their strategy skill to guess where the location of opponent's ships are. The game platform is targeted on the web-based platform, whose devices can surf or connect to the  Internet. It is developed by simple graphics for a better user experience and inspiration background music.
+Battleship is a game for two players, both of the players use their strategy skills to guess where the location of opponent's ships are. The game platform is targeted on the web-based platform, whose devices can surf or connect to the  Internet. It is developed by simple graphics for a better user experience and inspiration background music.
 
 ---
 # Game screens and flow #
