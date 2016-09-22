@@ -1,4 +1,4 @@
-![battleship logo](wiki/battleship.jpg)
+* * ![battleship logo](wiki/battleship.jpg)
 # Team & Title Details #
 
 ## Members: 
@@ -81,3 +81,10 @@ Before the game start, each player will arrange their ships secretly on the grid
 - sink sound track
 
 ---
+
+# Report on functional issue of game #
+* Before user started the game, user need to arrange the ship's position by using the button to set the position, but the buttons have the problem on getting the x and y position.
+* When user plays the game, user doesn't have option to go back or quit to main menu.
+* When user changes the position on ship, the message displayed below the board is doesn't working.
+* It can press the random button to change the position the ship only but cannot allow user to change their own position.
+* When user win or lose the game, the system will suddenly not responding and after it shows the score of the game.
