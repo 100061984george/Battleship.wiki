@@ -96,22 +96,23 @@ BattleShip/src - Store the coding files of the game.
 * 	/MenuController.VB - handles the drawing and user interactions from the menus in the game.
 * 	/UtilityFunctions.VB - handles the actions of the mouse.
 BattleShip/src/Model
-* 		/AIHardPlayer.VB - 
-* 		/AIMediumPlayer.VB
-* 		/AIOption.VB
-* 		/AIPlayer.VB
-* 		/AttackResult.VB
-* 		/BattleShipsGame.VB
-* 		/Direction.VB
-* 		/ISeaGrid.VB
-* 		/Player.VB
-* 		/ResultOfAttack.VB
-* 		/SeaGrid.VB
-* 		/SeaGridAdapter.VB
-* 		/Ship.VB
-* 		/ShipName.VB
-* 		/Tile.VB
-* 		/TileView.VB
+* 		/AIHardPlayer.VB -  store the data in the hard AI
+*		/AIMediumPlayer.VB - store data in the medium AI
+*		/AIOption.VB - menu bar which contain easy, medium and hard 
+*		/AIPlayer.VB -  use to generate coordinates and shoot at tile
+*		/AttackResult.VB - contain result after shoot
+*		/BattleShipsGame.VB - contain the process of game
+*		/Direction.VB - it is the two button
+*		/ISeaGrid.VB - display the board of game
+*		/Player.VB - Player can control the board which is attack or miss.
+*		/ResultOfAttack.VB - contain result of attack
+*		/SeaGrid.VB - display the result when the ship is deployed
+*		/SeaGridAdapter.VB - Let user to change in a sea grid tile
+*		/Ship.VB - contain the ship's details
+*		/ShipName.VB - display the ship name
+*		/Tile.VB - location on the grid
+*		/TileView.VB - contain the value that are visible for the given tile
+
 ---
 
 # Report on functional issue of game #
