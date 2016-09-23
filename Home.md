@@ -95,7 +95,9 @@ Before the game start, each player will arrange their ships secretly on the grid
 * 	/HighScoreController.VB - Controls displaying and collecting high score data.
 * 	/MenuController.VB - handles the drawing and user interactions from the menus in the game.
 * 	/UtilityFunctions.VB - handles the actions of the mouse.
+
 ###BattleShip/src/Model
+
 * 		/AIHardPlayer.VB -  store the data in the hard AI
 *		/AIMediumPlayer.VB - store data in the medium AI
 *		/AIOption.VB - menu bar which contain easy, medium and hard 
