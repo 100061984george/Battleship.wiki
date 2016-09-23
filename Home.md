@@ -83,8 +83,19 @@ Before the game start, each player will arrange their ships secretly on the grid
 ---
 
 # List and Description of all files #
-BattleShip/src
-* 	/Model
+BattleShip/src - Store the coding files of the game.
+* 	/Model - Store the coding files of the game model.
+* 	/DeploymentController.VB - Controls the players actions.
+* 	/DiscoveryController.VB - Handles input during the discovery phase of the game.
+* 	/EndingGameController.VB - Manage the interactions at the end of a game.
+* 	/GameController.VB - Control the game, manage user input, and display the current state of the game.
+* 	/GameLogic.VB - Present Graphical User Interface of the game.
+* 	/GameResources.VB - Load the resources of the game.
+* 	/GameState.VB - Control the actions and view displayed to the player.
+* 	/HighScoreController.VB - Controls displaying and collecting high score data.
+* 	/MenuController.VB - handles the drawing and user interactions from the menus in the game.
+* 	/UtilityFunctions.VB - handles the actions of the mouse.
+BattleShip/src/Model
 * 		/AIHardPlayer.VB - 
 * 		/AIMediumPlayer.VB
 * 		/AIOption.VB
@@ -101,17 +112,6 @@ BattleShip/src
 * 		/ShipName.VB
 * 		/Tile.VB
 * 		/TileView.VB
-* 	/DeploymentController.VB - Controls the players actions.
-* 	/DiscoveryController.VB - Handles input during the discovery phase of the game.
-* 	/EndingGameController.VB - Manage the interactions at the end of a game.
-* 	/GameController.VB - Control the game, manage user input, and display the current state of the game.
-* 	/GameLogic.VB - Present Graphical User Interface of the game.
-* 	/GameResources.VB - Load the resources of the game.
-* 	/GameState.VB - Control the actions and view displayed to the player.
-* 	/HighScoreController.VB - Controls displaying and collecting high score data.
-* 	/MenuController.VB - handles the drawing and user interactions from the menus in the game.
-* 	/UtilityFunctions.VB - handles the actions of the mouse.
-
 ---
 
 # Report on functional issue of game #
