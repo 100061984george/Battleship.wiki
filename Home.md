@@ -126,3 +126,15 @@ Before the game start, each player will arrange their ships secretly on the grid
 
 ---
 
+# Report of VB coding standards# 
+
+Visual Basic is a simple coding language. Follow the VB coding standards, it helps to save valuable time 
+and make the code readable for other people, including non-programmer people.
+
+* -Use Property to get and set procedure. User retrieves the property's value by get procedure 
+and store value by set procedure.
+* -Public sub refers to a public sub which can be used by all other VB form.
+* -Private sub refers to a privae sub which can only be used within one single VB form.
+* -Enum helps to store the data which are remain unchanged and logically related to each other. It helps to
+save valuable time in a way to reduce error occurs, simple coding for changing it easily in the future.
+* -Variable includes Local and Member variables and shared and Instance variables. There are various type of variables too, different data type are chosen by different variables.
