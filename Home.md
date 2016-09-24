@@ -152,10 +152,9 @@ save valuable time in a way to reduce error occurs, simple coding for changing i
 * Resources/images/FileDialog_Inactive.png
 * Resources/images/Scroll.png
 * Resources/images/Scroll_Small.png
-
-Resources/src/GameResources.vb - 
+* Resources/src/GameResources.vb - 
  Private Sub LoadSounds()
-        **NewSound("Siren", "siren.wav")** //unexisted resources
+        **NewSound("Siren", "siren.wav")**
     End Sub
 
 ---
