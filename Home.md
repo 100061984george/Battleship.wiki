@@ -84,7 +84,7 @@ Before the game start, each player will arrange their ships secretly on the grid
 
 # List and Description of all files #
 ###BattleShip/src - Store the coding files of the game.
-* 	/Model - Store the coding files of the game model.
+
 * 	/DeploymentController.VB - Controls the players actions.
 * 	/DiscoveryController.VB - Handles input during the discovery phase of the game.
 * 	/EndingGameController.VB - Manage the interactions at the end of a game.
@@ -143,9 +143,19 @@ save valuable time in a way to reduce error occurs, simple coding for changing i
 
 # Identify the code and resources which not been used #
 
-* Resources/images/explosion.png
-* Resources/image/splash.png
-* Resources/image/SwinGameAni.png
-* Resources/sounds/watershot.wav
+* Resources/images/SwinGameAni.png
+* Resources/fonts/maven_pro_regular.ttf
+* Resources/images/fdFile.png
+* Resources/images/fdFolder.png
+* Resources/images/FileDialog_Background.png
+* Resources/images/FileDialog_Active.png
+* Resources/images/FileDialog_Inactive.png
+* Resources/images/Scroll.png
+* Resources/images/Scroll_Small.png
+
+Resources/src/GameResources.vb - 
+ Private Sub LoadSounds()
+        **NewSound("Siren", "siren.wav")** //unexisted resources
+    End Sub
 
 ---
