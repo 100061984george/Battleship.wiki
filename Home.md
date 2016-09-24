@@ -138,3 +138,14 @@ and store value by set procedure.
 * _Enum_ helps to store the data which are remain unchanged and logically related to each other. It helps to
 save valuable time in a way to reduce error occurs, simple coding for changing it easily in the future.
 * _Variable_ includes Local and Member variables and shared and Instance variables. There are various type of variables too, different data type are chosen by different variables.
+
+---
+
+# Identify the code and resources which not been used #
+
+* Resources/images/explosion.png
+* Resources/image/splash.png
+* Resources/image/SwinGameAni.png
+* Resources/sounds/watershot.wav
+
+---
