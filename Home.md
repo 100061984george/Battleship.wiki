@@ -1,4 +1,4 @@
-* * ![battleship logo](wiki/battleship.jpg)
+ ![battleship logo](wiki/battleship.jpg)
 
 # Team & Title Details #
 
