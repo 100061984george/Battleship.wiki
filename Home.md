@@ -159,3 +159,8 @@ save valuable time in a way to reduce error occurs, simple coding for changing i
     End Sub
 
 ---
+
+# New Features #
+* Able to change background picture
+* Add in more types of ships
+* First shot on the ship can get double points
