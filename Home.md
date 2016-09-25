@@ -164,3 +164,5 @@ save valuable time in a way to reduce error occurs, simple coding for changing i
 * Able to change background picture
 * Add in more types of ships
 * First shot on the ship can get double points
+* Player who gets one time streak can get more points than usual
+* Points collected can be use to buy equipment. For example, equipment which has the function of providing sneak peak / tips of the location of the enemy's boat can be provided in the store. 
