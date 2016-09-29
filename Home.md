@@ -127,21 +127,6 @@ Before the game start, each player will arrange their ships secretly on the grid
 
 ---
 
-# Report of VB coding standards# 
-
-Visual Basic is a simple coding language. Follow the VB coding standards, it helps to save valuable time 
-and make the code readable for other people, including non-programmer people.
-
-* Use _Property_ to get and set procedure. User retrieves the property's value by get procedure 
-and store value by set procedure.
-* _Public sub_ refers to a public sub which can be used by all other VB form.
-* _Private sub_ refers to a privae sub which can only be used within one single VB form.
-* _Enum_ helps to store the data which are remain unchanged and logically related to each other. It helps to
-save valuable time in a way to reduce error occurs, simple coding for changing it easily in the future.
-* _Variable_ includes Local and Member variables and shared and Instance variables. There are various type of variables too, different data type are chosen by different variables.
-
----
-
 # Identify the code and resources which not been used #
 
 * Resources/images/SwinGameAni.png
@@ -166,3 +151,5 @@ save valuable time in a way to reduce error occurs, simple coding for changing i
 * First shot on the ship can get double points
 * Player who gets one time streak can get more points than usual
 * Points collected can be use to buy equipment. For example, equipment which has the function of providing sneak peak / tips of the location of the enemy's boat can be provided in the store. 
+* Change the sound when the target has been hit.
+* After the whole boat has been hit, the boat will appear on the board.  
